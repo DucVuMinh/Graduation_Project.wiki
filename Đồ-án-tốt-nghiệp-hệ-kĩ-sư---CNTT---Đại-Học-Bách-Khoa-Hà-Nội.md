@@ -1,0 +1,1 @@
+Đây là đồ án tốt nghiệp đại học của tôi với hướng nghiên cứu tập trung vào bài toán xử lý ngôn ngữ tự nhiên, sử dụng mạng neutral network
